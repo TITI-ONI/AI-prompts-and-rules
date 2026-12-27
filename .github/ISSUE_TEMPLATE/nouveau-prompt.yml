@@ -1,0 +1,66 @@
+name: Proposer un nouveau prompt ou une instruction
+description: Partage une instruction ou un prompt utile avec la communauté
+title: "[Ajout] : "
+labels: ["nouveau-prompt"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Merci de contribuer à **prompt-library** ! Remplis les champs ci-dessous pour proposer ton ajout.
+        > ⚠️ Pour **ChatGPT (instructions personnalisées)**, veille à ne pas dépasser **1 500 caractères**.
+
+  - type: dropdown
+    id: theme
+    attributes:
+      label: Dossier / Catégorie cible
+      description: Où cet élément doit-il être rangé ?
+      options:
+        - instructions/chatgpt (max 1 500 caractères)
+        - instructions/claude
+        - instructions/gemini
+        - instructions/general
+        - prompts/01-general
+        - prompts/02-developpement
+        - prompts/03-litterature-et-ecriture
+        - prompts/04-specifiques-modeles
+        - prompts/05-education-et-revisions
+        - prompts/06-langues-et-traduction
+        - prompts/07-donnees-et-analyse
+        - prompts/08-design-et-creation
+        - prompts/09-carriere-et-pro
+        - prompts/10-recherche-et-synthese
+        - Autre (préciser dans l'objectif)
+    validations:
+      required: true
+
+  - type: input
+    id: compatible
+    attributes:
+      label: IA recommandée(s)
+      placeholder: "Ex. : Tous, ou Claude, Gemini, ChatGPT..."
+    validations:
+      required: true
+
+  - type: input
+    id: objectif
+    attributes:
+      label: Objectif
+      description: En une phrase, à quoi sert cet élément ?
+      placeholder: "Ex. : Expliquer un bug sans donner la solution tout de suite."
+    validations:
+      required: true
+
+  - type: input
+    id: variables
+    attributes:
+      label: Variables à remplacer (optionnel)
+      placeholder: "Ex. : [CODE], [NIVEAU], [SUJET]"
+
+  - type: textarea
+    id: prompt_text
+    attributes:
+      label: Texte exact
+      description: Colle ici le prompt ou l'instruction.
+      placeholder: "Tu es un..."
+    validations:
+      required: true
