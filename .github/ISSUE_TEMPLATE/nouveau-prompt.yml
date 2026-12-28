@@ -6,7 +6,7 @@ body:
   - type: markdown
     attributes:
       value: |
-        Merci de contribuer à **prompt-library** ! Remplis les champs ci-dessous pour proposer ton ajout.
+        Merci de contribuer à **AI-prompts-and-rules** ! Remplis les champs ci-dessous pour proposer ton ajout.
         > ⚠️ Pour **ChatGPT (instructions personnalisées)**, veille à ne pas dépasser **1 500 caractères**.
 
   - type: dropdown
@@ -49,6 +49,13 @@ body:
       placeholder: "Ex. : Expliquer un bug sans donner la solution tout de suite."
     validations:
       required: true
+
+  - type: input
+    id: auteur
+    attributes:
+      label: Pseudo / Auteur (optionnel)
+      description: Indique ton pseudo pour être crédité en tant que personne ayant partagé cet ajout.
+      placeholder: "Ex. : Alex"
 
   - type: input
     id: variables
