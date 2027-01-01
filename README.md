@@ -1,6 +1,8 @@
-# prompt-library
+# ai-prompts-and-rules
 
-Une bibliothèque collaborative d'instructions et de prompts pour IA (ChatGPT, Claude, Gemini, etc.), organisée par usage et par modèle, ouverte aux contributions.
+Une bibliothèque collaborative d'instructions et de prompts pour IA (ChatGPT, Claude, Gemini, etc.), organisée par usage et par modèle, ouverte aux contributions et accompagnée d'une interface web pour explorer, copier et proposer de nouveaux ajouts.
+
+🌐 **Site en ligne :** [https://ai-prompts-and-rules.tbhwf.com/](https://ai-prompts-and-rules.tbhwf.com/)
 
 ## Structure du dépôt
 
@@ -21,16 +23,26 @@ Une bibliothèque collaborative d'instructions et de prompts pour IA (ChatGPT, C
   * [09 - Carrière et pro](./prompts/09-carriere-et-pro/) : Communication et organisation pros.
   * [10 - Recherche et synthèse](./prompts/10-recherche-et-synthese/) : Comparaison, synthèse, vérification.
 
+## Site web et fonctionnalités
+
+* Récupération en direct des fichiers `.md` depuis GitHub, avec filtrage par onglets, recherche, dossiers dépliables et compteur de visites.
+* Bascule entre aperçu Markdown et texte brut, copie en un clic et alerte de longueur lorsque le texte dépasse la limite recommandée.
+* Guide et mini-IA de navigation intégrés pour t'aider à repérer facilement les dossiers et contenus utiles.
+
 ## Comment utiliser une entrée
 
-1. Ouvre le fichier `.md` correspondant dans `instructions/` ou dans `prompts/`.
-2. Copie le texte situé dans le bloc de code.
+1. Ouvre le fichier `.md` correspondant dans `instructions/` ou dans `prompts/` (ou consulte-le directement sur le site).
+2. Copie le texte situé dans le bloc de code (ou utilise le bouton de copie sur le site).
 3. Remplace les variables entre crochets (ex. : `[CODE]`, `[SUJET]`, `[NIVEAU]`) par tes propres informations.
 4. Colle le texte dans ton IA (dans une conversation ou dans les instructions dédiées).
 
 ## Contribuer
 
-Les ajouts et améliorations sont bienvenus via Issue ou Pull Request. Consulte [CONTRIBUTING.md](./CONTRIBUTING.md) pour connaître les conventions de formatage et de classement.
+Les ajouts et améliorations sont bienvenus :
+
+1. Rends-toi sur [ai-prompts-and-rules.tbhwf.com](https://ai-prompts-and-rules.tbhwf.com/) et clique sur **« + Proposer un ajout »**.
+2. Choisis le type et la catégorie, puis renseigne le titre, le texte et ton **pseudo** afin d'être crédité.
+3. Ouvre une Issue GitHub pré-remplie ou laisse le site envoyer la demande, ou passe par Pull Request / Issue manuelle. Consulte [CONTRIBUTING.md](./CONTRIBUTING.md) pour connaître les conventions de formatage et de classement.
 
 ## Licence
 
